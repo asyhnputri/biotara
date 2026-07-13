@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* ==========================
+   BIOTARA Design System
+========================== */
+
+:root {
+  --primary: #15803d;
+  --secondary: #22c55e;
+  --light: #f0fdf4;
+  --accent: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #111827;
+}
+html {
+  scroll-behavior: smooth;
+}
